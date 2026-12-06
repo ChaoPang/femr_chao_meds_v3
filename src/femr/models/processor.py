@@ -177,7 +177,7 @@ class BatchCreator:
         # per_subject_ages.append((event.time - birth) / datetime.timedelta(days=1))
         per_subject_ages.append((birth - birth) / datetime.timedelta(days=1))
         per_subject_time_data.append([1, 0, 0, 0, 0])
-        per_subject_timestamps.append(event.time.replace(tzinfo=datetime.timezone.utc).timestamp())
+        per_subject_timestamps.append(birth.replace(tzinfo=datetime.timezone.utc).timestamp())
                 
         for event in subject.events:
             if event.time is None or (
